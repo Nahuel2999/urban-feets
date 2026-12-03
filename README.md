@@ -158,7 +158,7 @@ Los precios, talles, beneficios y condiciones se utilizan como contenido de demo
 
 - Cada página tiene su propio título, descripción y encabezado principal. Los encabezados secundarios organizan el contenido por tema.
 - Las imágenes informativas tienen nombres de archivo descriptivos y texto alternativo. Los iconos de beneficios conservan `alt=""` porque el texto contiguo ya comunica la misma información.
-- Los carruseles se controlan manualmente. Los botones, las pestañas y las etiquetas de oferta usan el naranja original del sitio.
+- Los carruseles se controlan manualmente. Los botones, las pestañas y la etiqueta «Unisex» usan naranja claro con texto azul noche. Las ofertas y el subrayado del menú usan un naranja más intenso. En Contacto, el contorno azul noche distingue el foco del formulario y del acordeón.
 
 ## Cómo abrir el sitio
 

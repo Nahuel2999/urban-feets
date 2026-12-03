@@ -35,7 +35,7 @@ $radio-borde: .5rem;
 
 // ===== Fondos y sombras =====
 $sombra-foco: rgba(249, 115, 22, .2);
-$sombra-acordeon: rgba(249, 115, 22, .25);
+$sombra-acordeon: rgba($color-orange-bright, .25);
 $sombra-tarjeta: rgba(17, 24, 39, .15);
 $fondo-leyenda: rgba(17, 24, 39, .8);
 $fondo-control: rgba(17, 24, 39, .25);

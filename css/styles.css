@@ -465,6 +465,12 @@ aside {
   align-items: stretch;
   gap: 1.25rem;
 }
+.formulario-contacto input:focus-visible,
+.formulario-contacto select:focus-visible,
+.formulario-contacto textarea:focus-visible {
+  outline: 0.2rem solid var(--color-ink);
+  outline-offset: 0.15rem;
+}
 
 .lista-redes {
   list-style: none;
@@ -502,7 +508,11 @@ aside {
 }
 .acordeon-preguntas .accordion-button:focus {
   border-color: var(--color-orange-bright);
-  box-shadow: 0 0 0 0.2rem rgba(249, 115, 22, 0.25);
+  box-shadow: 0 0 0 0.2rem rgba(251, 146, 60, 0.25);
+}
+.acordeon-preguntas .accordion-button:focus-visible {
+  outline: 0.2rem solid var(--color-ink);
+  outline-offset: 0.15rem;
 }
 .acordeon-preguntas .accordion-body {
   background-color: var(--color-white);
