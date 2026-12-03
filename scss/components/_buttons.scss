@@ -15,9 +15,9 @@
   .boton-enlace {
     display: inline-block;
     width: auto;
-    @include mixins.espaciado-y-borde-boton(.5em 1em, var(--color-orange));
-    color: var(--color-orange);
-    background-color: var(--color-white);
+    @include mixins.espaciado-y-borde-boton(.5em 1em, var(--color-orange-soft));
+    color: var(--color-ink);
+    background-color: var(--color-orange-soft);
     text-decoration: none;
     font-weight: 700;
     border-radius: variables.$radio-compacto;
@@ -26,9 +26,7 @@
 
     &:hover,
     &:focus {
-      background-color: var(--color-orange);
-      border-color: var(--color-orange);
-      color: var(--color-ink);
+      border-color: var(--color-ink);
     }
 
     &:active {

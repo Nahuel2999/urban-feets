@@ -1,4 +1,5 @@
 @use "../utilities/variables";
+@use "../utilities/mixins";
 
 
 @mixin estructura {
@@ -7,6 +8,12 @@
     flex-direction: column;
     align-items: stretch;
     gap: variables.$espacio-lg;
+
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      @include mixins.foco-visible(var(--color-ink));
+    }
   }
 }
 

@@ -22,6 +22,10 @@
       &:focus {
         @include mixins.foco-control(variables.$sombra-acordeon);
       }
+
+      &:focus-visible {
+        @include mixins.foco-visible(var(--color-ink));
+      }
     }
 
     .accordion-body {

@@ -164,7 +164,7 @@
       gap: variables.$espacio-md;
       color: var(--color-white);
       background-color: var(--color-ink);
-      border-color: var(--color-orange);
+      border-color: var(--color-orange-soft);
 
       .titulo-seccion {
         margin-bottom: variables.$espacio-xs;
@@ -249,9 +249,9 @@
     align-items: center;
     gap: variables.$espacio-md;
     padding: variables.$espacio-md + variables.$espacio-minimo;
-    border-left: .3rem solid var(--color-orange);
+    border-left: .3rem solid var(--color-orange-soft);
     border-radius: variables.$radio-borde;
-    background: linear-gradient(135deg, var(--color-block), var(--color-white));
+    background: linear-gradient(135deg, var(--color-page), var(--color-white) 78%);
 
     > * {
       margin: 0;

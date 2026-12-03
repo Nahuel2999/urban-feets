@@ -52,19 +52,20 @@
     }
 
     &[aria-current="page"] {
-      color: var(--color-orange-bright);
-      border-color: var(--color-orange-bright);
+      color: var(--color-white);
+      text-decoration: underline .125em var(--color-orange-bright);
+      text-underline-offset: .35em;
     }
 
     &:hover,
     &:focus {
-      color: var(--color-orange-bright);
-      border-color: var(--color-orange-bright);
+      text-decoration: underline .125em var(--color-orange-bright);
+      text-underline-offset: .35em;
     }
 
     &:active {
       color: var(--color-ink);
-      background-color: var(--color-orange);
+      background-color: var(--color-orange-bright);
     }
   }
 }
@@ -107,7 +108,7 @@
         z-index: 20;
         width: min(88vw, 18rem);
         padding: variables.$espacio-sm;
-        border: variables.$borde-fino solid var(--color-orange);
+        border: variables.$borde-fino solid var(--color-orange-bright);
         border-radius: variables.$radio-borde;
         background-color: var(--color-ink);
         box-shadow: 0 variables.$espacio-sm variables.$espacio-md rgba(17, 24, 39, .28);
