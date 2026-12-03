@@ -150,7 +150,7 @@
   .lista-valores .tarjeta-valor {
     &:hover {
       transform: translateY(-.2rem);
-      border-color: var(--color-orange);
+      border-color: var(--color-orange-soft);
       box-shadow: 0 variables.$espacio-sm variables.$espacio-md variables.$sombra-tarjeta;
     }
 

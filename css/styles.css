@@ -294,7 +294,7 @@ aside {
   gap: 1rem;
   color: var(--color-white);
   background-color: var(--color-ink);
-  border-color: var(--color-orange);
+  border-color: var(--color-orange-soft);
 }
 .pagina-catalogo .seccion-ofertas-catalogo .titulo-seccion {
   margin-bottom: 0.35rem;
@@ -427,7 +427,7 @@ aside {
 .grilla-ofertas .tarjeta-oferta:hover,
 .lista-valores .tarjeta-valor:hover {
   transform: translateY(-0.2rem);
-  border-color: var(--color-orange);
+  border-color: var(--color-orange-soft);
   box-shadow: 0 0.5rem 1rem rgba(17, 24, 39, 0.15);
 }
 .grilla-productos .tarjeta-producto:focus-within,
@@ -761,7 +761,7 @@ textarea {
 .controles-catalogo .btn-check:checked + .btn-outline-secondary {
   color: var(--color-white);
   background-color: var(--color-ink);
-  border-color: var(--color-orange);
+  border-color: var(--color-orange-soft);
 }
 .controles-catalogo .btn-check:focus-visible + .btn-outline-secondary {
   outline: 0.2rem solid var(--color-orange-bright);
