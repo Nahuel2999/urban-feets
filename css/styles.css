@@ -16,10 +16,8 @@
   --color-border-strong: #d1d5db;
   --color-input-border: #6b7280;
   --color-muted: #4b5563;
-  --color-orange: #ea580c;
   --color-orange-bright: #fb923c;
   --color-orange-soft: #fdba74;
-  --color-orange-dark: #c2410c;
   --color-social-visited: #fdba74;
 }
 
@@ -911,8 +909,8 @@ textarea {
 .pestanas-ofertas.nav-tabs .nav-link:focus-visible,
 .pestanas-ofertas.nav-tabs .nav-link.active {
   color: var(--color-ink);
-  background-color: var(--color-orange);
-  border-color: var(--color-orange);
+  background-color: var(--color-orange-soft);
+  border-color: var(--color-orange-soft);
 }
 
 /* ===== Preguntas frecuentes ===== */
