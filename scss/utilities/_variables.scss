@@ -2,17 +2,17 @@
 $color-white: #fff;
 $color-ink: #111827;
 $color-text: #1F2937;
-$color-page: #F3F4F6;
-$color-block: #e0e1e4;
-$color-border: #e5e7eb;
+$color-page: #eef0f2;
+$color-block: #f8f9fa;
+$color-border: #dce0e5;
 $color-border-strong: #d1d5db;
 $color-input-border: #6b7280;
 $color-muted: #4b5563;
 $color-orange: #ea580c;
-$color-orange-bright: #f97316;
+$color-orange-bright: #fb923c;
 $color-orange-soft: #fdba74;
 $color-orange-dark: #c2410c;
-$color-social-visited: #f9a66c;
+$color-social-visited: $color-orange-soft;
 
 // ===== Puntos de quiebre responsivos =====
 $menu-movil: 61.99rem;

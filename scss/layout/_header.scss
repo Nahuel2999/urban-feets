@@ -6,7 +6,7 @@
   .encabezado-navbar {
     background-color: var(--color-ink);
     color: var(--color-white);
-    border-bottom: variables.$espacio-minimo solid var(--color-orange);
+    border-bottom: variables.$espacio-minimo solid var(--color-orange-bright);
     display: grid;
     grid-template-columns: auto minmax(0, 1fr) auto;
     grid-template-areas: "logo marca menu";

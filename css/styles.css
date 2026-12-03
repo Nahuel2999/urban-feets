@@ -10,17 +10,17 @@
   --color-white: #fff;
   --color-ink: #111827;
   --color-text: #1F2937;
-  --color-page: #F3F4F6;
-  --color-block: #e0e1e4;
-  --color-border: #e5e7eb;
+  --color-page: #eef0f2;
+  --color-block: #f8f9fa;
+  --color-border: #dce0e5;
   --color-border-strong: #d1d5db;
   --color-input-border: #6b7280;
   --color-muted: #4b5563;
   --color-orange: #ea580c;
-  --color-orange-bright: #f97316;
+  --color-orange-bright: #fb923c;
   --color-orange-soft: #fdba74;
   --color-orange-dark: #c2410c;
-  --color-social-visited: #f9a66c;
+  --color-social-visited: #fdba74;
 }
 
 /* ===== Estilos generales ===== */
@@ -56,7 +56,7 @@ body {
 .encabezado-navbar {
   background-color: var(--color-ink);
   color: var(--color-white);
-  border-bottom: 0.25rem solid var(--color-orange);
+  border-bottom: 0.25rem solid var(--color-orange-bright);
   display: grid;
   grid-template-columns: auto minmax(0, 1fr) auto;
   grid-template-areas: "logo marca menu";
@@ -132,16 +132,17 @@ body {
   color: var(--color-orange-soft);
 }
 .enlace-menu[aria-current=page] {
-  color: var(--color-orange-bright);
-  border-color: var(--color-orange-bright);
+  color: var(--color-white);
+  text-decoration: underline 0.125em var(--color-orange-bright);
+  text-underline-offset: 0.35em;
 }
 .enlace-menu:hover, .enlace-menu:focus {
-  color: var(--color-orange-bright);
-  border-color: var(--color-orange-bright);
+  text-decoration: underline 0.125em var(--color-orange-bright);
+  text-underline-offset: 0.35em;
 }
 .enlace-menu:active {
   color: var(--color-ink);
-  background-color: var(--color-orange);
+  background-color: var(--color-orange-bright);
 }
 
 /* ===== Migas de pan ===== */
@@ -518,7 +519,7 @@ aside {
 .titulo-tarjeta {
   color: var(--color-ink);
   font-size: 1.2rem;
-  text-decoration: underline var(--color-orange);
+  text-decoration: underline var(--color-orange-soft);
   text-underline-offset: 0.2em;
 }
 
@@ -624,9 +625,9 @@ main a:not(.boton-enlace):hover, main a:not(.boton-enlace):focus {
   display: inline-block;
   width: auto;
   padding: 0.5em 1em;
-  border: 0.125rem solid var(--color-orange);
-  color: var(--color-orange);
-  background-color: var(--color-white);
+  border: 0.125rem solid var(--color-orange-soft);
+  color: var(--color-ink);
+  background-color: var(--color-orange-soft);
   text-decoration: none;
   font-weight: 700;
   border-radius: 0.375rem;
@@ -634,9 +635,7 @@ main a:not(.boton-enlace):hover, main a:not(.boton-enlace):focus {
   transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 .boton-enlace:hover, .boton-enlace:focus {
-  background-color: var(--color-orange);
-  border-color: var(--color-orange);
-  color: var(--color-ink);
+  border-color: var(--color-ink);
 }
 .boton-enlace:active {
   background-color: var(--color-ink);
@@ -933,9 +932,9 @@ textarea {
   align-items: center;
   gap: 1rem;
   padding: 1.25rem;
-  border-left: 0.3rem solid var(--color-orange);
+  border-left: 0.3rem solid var(--color-orange-soft);
   border-radius: 0.5rem;
-  background: linear-gradient(135deg, var(--color-block), var(--color-white));
+  background: linear-gradient(135deg, var(--color-page), var(--color-white) 78%);
 }
 .presentacion-inicio > * {
   margin: 0;
@@ -1061,7 +1060,7 @@ textarea {
     z-index: 20;
     width: min(88vw, 18rem);
     padding: 0.5rem;
-    border: 0.0625rem solid var(--color-orange);
+    border: 0.0625rem solid var(--color-orange-bright);
     border-radius: 0.5rem;
     background-color: var(--color-ink);
     box-shadow: 0 0.5rem 1rem rgba(17, 24, 39, 0.28);
