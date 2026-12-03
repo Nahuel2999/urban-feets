@@ -102,12 +102,13 @@
   main {
     a {
       &:not(.boton-enlace) {
+        color: var(--color-ink);
         transition: color variables.$transicion-rapida;
       }
 
       &:not(.boton-enlace):hover,
       &:not(.boton-enlace):focus {
-        color: var(--color-orange-dark);
+        color: var(--color-ink);
       }
     }
   }

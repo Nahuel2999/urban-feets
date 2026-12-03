@@ -30,6 +30,13 @@
     .btn-outline-secondary {
       color: var(--color-ink);
       border-color: var(--color-border-strong);
+
+      &:hover,
+      &:active {
+        color: var(--color-white);
+        background-color: var(--color-ink);
+        border-color: var(--color-ink);
+      }
     }
 
     .btn-check {

@@ -33,7 +33,7 @@
     background-color: var(--color-white);
     background-image:
       linear-gradient(variables.$fondo-contenido, variables.$fondo-contenido),
-      url("../assets/fondo.webp");
+      url("../assets/textura-geometrica-clara.webp");
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -282,7 +282,7 @@
   }
 
   .kicker-inicio {
-    color: var(--color-orange-dark);
+    color: var(--color-ink);
     font-size: .85rem;
     font-weight: 700;
     letter-spacing: .08em;
@@ -302,20 +302,6 @@
     gap: variables.$espacio-lg;
   }
 
-  .encabezado-carrusel-inicio {
-    display: flex;
-    flex-direction: column;
-    gap: variables.$espacio-sm;
-
-    h3,
-    p {
-      margin: 0;
-    }
-
-    p {
-      color: var(--color-muted);
-    }
-  }
 }
 
 @mixin tablet {

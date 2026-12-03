@@ -18,8 +18,10 @@
 
   .titulo-tarjeta {
     @extend %titulo-destacado;
-    color: var(--color-orange);
+    color: var(--color-ink);
     font-size: 1.2rem;
+    text-decoration: underline var(--color-orange);
+    text-underline-offset: .2em;
   }
 }
 

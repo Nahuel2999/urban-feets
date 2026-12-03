@@ -14,7 +14,7 @@
   --color-block: #e0e1e4;
   --color-border: #e5e7eb;
   --color-border-strong: #d1d5db;
-  --color-input-border: #9ca3af;
+  --color-input-border: #6b7280;
   --color-muted: #4b5563;
   --color-orange: #ea580c;
   --color-orange-bright: #f97316;
@@ -140,7 +140,7 @@ body {
   border-color: var(--color-orange-bright);
 }
 .enlace-menu:active {
-  color: var(--color-white);
+  color: var(--color-ink);
   background-color: var(--color-orange);
 }
 
@@ -151,11 +151,11 @@ body {
 }
 
 .breadcrumb-item a {
-  color: var(--color-orange-dark);
+  color: var(--color-ink);
   text-decoration: none;
 }
 .breadcrumb-item a:hover, .breadcrumb-item a:focus {
-  color: var(--color-orange);
+  color: var(--color-ink);
   text-decoration: underline;
 }
 
@@ -174,7 +174,7 @@ body {
   margin-top: 1rem;
   margin-bottom: 1rem;
   background-color: var(--color-white);
-  background-image: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)), url("../assets/fondo.webp");
+  background-image: linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)), url("../assets/textura-geometrica-clara.webp");
   background-position: center;
   background-size: cover;
   background-repeat: no-repeat;
@@ -516,8 +516,10 @@ aside {
 }
 
 .titulo-tarjeta {
-  color: var(--color-orange);
+  color: var(--color-ink);
   font-size: 1.2rem;
+  text-decoration: underline var(--color-orange);
+  text-underline-offset: 0.2em;
 }
 
 /* ===== Imágenes ===== */
@@ -554,7 +556,7 @@ img {
   left: 0;
   padding: 1rem 3.5rem;
   color: var(--color-white);
-  background-color: rgba(17, 24, 39, 0.72);
+  background-color: rgba(17, 24, 39, 0.8);
 }
 .carrusel-sitio .carousel-caption p {
   margin: 0;
@@ -605,15 +607,16 @@ img {
   text-decoration: underline;
 }
 .enlace-red-social:active {
-  color: var(--color-orange);
+  color: var(--color-orange-bright);
 }
 
 /* ===== Enlaces del contenido ===== */
 main a:not(.boton-enlace) {
+  color: var(--color-ink);
   transition: color 0.2s ease;
 }
 main a:not(.boton-enlace):hover, main a:not(.boton-enlace):focus {
-  color: var(--color-orange-dark);
+  color: var(--color-ink);
 }
 
 /* ===== Botones ===== */
@@ -633,11 +636,11 @@ main a:not(.boton-enlace):hover, main a:not(.boton-enlace):focus {
 .boton-enlace:hover, .boton-enlace:focus {
   background-color: var(--color-orange);
   border-color: var(--color-orange);
-  color: var(--color-white);
+  color: var(--color-ink);
 }
 .boton-enlace:active {
-  background-color: var(--color-orange-dark);
-  border-color: var(--color-orange-dark);
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
   color: var(--color-white);
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -750,6 +753,11 @@ textarea {
 .controles-catalogo .btn-outline-secondary {
   color: var(--color-ink);
   border-color: var(--color-border-strong);
+}
+.controles-catalogo .btn-outline-secondary:hover, .controles-catalogo .btn-outline-secondary:active {
+  color: var(--color-white);
+  background-color: var(--color-ink);
+  border-color: var(--color-ink);
 }
 .controles-catalogo .btn-check:checked + .btn-outline-secondary {
   color: var(--color-white);
@@ -903,7 +911,7 @@ textarea {
 .pestanas-ofertas.nav-tabs .nav-link:hover,
 .pestanas-ofertas.nav-tabs .nav-link:focus-visible,
 .pestanas-ofertas.nav-tabs .nav-link.active {
-  color: var(--color-white);
+  color: var(--color-ink);
   background-color: var(--color-orange);
   border-color: var(--color-orange);
 }
@@ -956,7 +964,7 @@ textarea {
 }
 
 .kicker-inicio {
-  color: var(--color-orange-dark);
+  color: var(--color-ink);
   font-size: 0.85rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -974,19 +982,6 @@ textarea {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
-}
-
-.encabezado-carrusel-inicio {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-}
-.encabezado-carrusel-inicio h3,
-.encabezado-carrusel-inicio p {
-  margin: 0;
-}
-.encabezado-carrusel-inicio p {
-  color: var(--color-muted);
 }
 
 .grilla-beneficios-inicio {

@@ -63,7 +63,7 @@
     }
 
     &:active {
-      color: var(--color-white);
+      color: var(--color-ink);
       background-color: var(--color-orange);
     }
   }
@@ -78,12 +78,12 @@
 
   .breadcrumb-item {
     a {
-      color: var(--color-orange-dark);
+      color: var(--color-ink);
       text-decoration: none;
 
       &:hover,
       &:focus {
-        color: var(--color-orange);
+        color: var(--color-ink);
         text-decoration: underline;
       }
     }

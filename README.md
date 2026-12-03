@@ -154,6 +154,12 @@ Los precios, talles, beneficios y condiciones se utilizan como contenido de demo
 - `entrada-grillas`, en `scss/components/_cards.scss`, combina opacidad y un ascenso leve en las grillas de Catálogo y Ofertas. Se anima la grilla como conjunto y cada tarjeta conserva su efecto al pasar el cursor. Las entradas son breves y el desplazamiento vertical de la página es el habitual del navegador.
 - Los dos efectos propios se ejecutan solo con `prefers-reduced-motion: no-preference`. Si el usuario prefiere reducir el movimiento, `scss/base/_base.scss` también desactiva la entrada de los títulos y acorta las demás transiciones.
 
+## SEO on-page y accesibilidad
+
+- Cada página tiene su propio título, descripción y encabezado principal. Los encabezados secundarios organizan el contenido por tema.
+- Las imágenes informativas tienen nombres de archivo descriptivos y texto alternativo. Los iconos de beneficios conservan `alt=""` porque el texto contiguo ya comunica la misma información.
+- Los carruseles se controlan manualmente. Los botones, las pestañas y las etiquetas de oferta usan el naranja original del sitio.
+
 ## Cómo abrir el sitio
 
 Para visualizar el sitio no se requiere instalación ni compilación adicional, ya que el repositorio incluye la hoja de estilos compilada.
