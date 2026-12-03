@@ -94,6 +94,27 @@
   }
 }
 
+@mixin entrada-grillas {
+  @media (prefers-reduced-motion: no-preference) {
+    @keyframes entrada-grillas {
+      from {
+        opacity: .4;
+        transform: translateY(.5rem);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .grilla-productos,
+    .grilla-ofertas {
+      animation: entrada-grillas .4s ease-out;
+    }
+  }
+}
+
 @mixin modales {
   /* ===== Ventanas de detalle de producto ===== */
   .modal-producto {

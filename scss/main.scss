@@ -73,6 +73,8 @@
 @include accordion.tipografia;
 @include contenido.portada;
 @include cards.beneficios;
+@include contenido.entrada-portada;
+@include cards.entrada-grillas;
 
 // Puntos de quiebre y movimiento reducido
 @include nav.menu-movil;

@@ -1023,6 +1023,37 @@ textarea {
   line-height: 1.45;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes entrada-portada {
+    from {
+      opacity: 0;
+      transform: translateY(0.75rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .imagen-portada {
+    animation: entrada-portada 0.5s ease-out;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes entrada-grillas {
+    from {
+      opacity: 0.4;
+      transform: translateY(0.5rem);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  .grilla-productos,
+  .grilla-ofertas {
+    animation: entrada-grillas 0.4s ease-out;
+  }
+}
 /* ===== Menú desplegable en móvil y tablet ===== */
 @media (max-width: 61.99rem) {
   .menu-navegacion {

@@ -23,7 +23,7 @@ El proyecto cuenta con un diseño responsive y una arquitectura de estilos modul
 - **GitHub Pages** para la publicación del sitio web.
 - **ChatGPT (OpenAI)** como herramienta de apoyo para explorar mejoras, revisar el código y organizar la documentación. Las sugerencias se revisan y adaptan al proyecto antes de incorporarse.
 
-Bootstrap y Google Fonts se cargan desde servicios externos mediante CDN, por lo que requieren conexión a internet.
+Bootstrap, Google Fonts y Animate.css se cargan desde servicios externos mediante CDN, por lo que requieren conexión a internet.
 
 ## Estructura del proyecto
 
@@ -147,6 +147,13 @@ El archivo `css/styles.css` es generado automáticamente mediante Sass y no debe
 
 Los precios, talles, beneficios y condiciones se utilizan como contenido de demostración.
 
+## Animaciones y movimiento reducido
+
+- Animate.css aplica `animate__fadeInDown` a los títulos principales de cada página para darles prioridad visual al abrirla.
+- `entrada-portada`, en `scss/layout/_content.scss`, hace aparecer la imagen principal de Inicio con un ascenso breve.
+- `entrada-grillas`, en `scss/components/_cards.scss`, combina opacidad y un ascenso leve en las grillas de Catálogo y Ofertas. Se anima la grilla como conjunto y cada tarjeta conserva su efecto al pasar el cursor. Las entradas son breves y el desplazamiento vertical de la página es el habitual del navegador.
+- Los dos efectos propios se ejecutan solo con `prefers-reduced-motion: no-preference`. Si el usuario prefiere reducir el movimiento, `scss/base/_base.scss` también desactiva la entrada de los títulos y acorta las demás transiciones.
+
 ## Cómo abrir el sitio
 
 Para visualizar el sitio no se requiere instalación ni compilación adicional, ya que el repositorio incluye la hoja de estilos compilada.
@@ -165,7 +172,7 @@ cd urban-feets
 
 Abrir el archivo `index.html` en un navegador.
 
-Bootstrap y las tipografías requieren conexión a internet.
+Bootstrap, las tipografías y Animate.css requieren conexión a internet.
 
 ## Compilación de SCSS
 
