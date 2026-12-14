@@ -165,6 +165,10 @@
       color: var(--color-white);
       background-color: var(--color-ink);
       border-color: var(--color-orange-soft);
+      border-style: solid;
+      border-width: variables.$borde-fino;
+      border-radius: variables.$radio-borde;
+      padding: variables.$espacio-md variables.$espacio-lg;
 
       .titulo-seccion {
         margin-bottom: variables.$espacio-xs;
@@ -240,7 +244,22 @@
 @mixin portada {
   /* ===== Portada de inicio ===== */
   .pagina-inicio .seccion-bienvenida {
-    gap: 1.5rem;
+    gap: clamp(variables.$espacio-lg, 3vw, 2.25rem);
+    padding: clamp(variables.$espacio-lg, 3vw, 2.25rem);
+  }
+
+  .pagina-inicio {
+    .seccion-catalogo-inicio,
+    .seccion-ofertas-seccion-resumen {
+      justify-content: center;
+      min-height: 12rem;
+      padding: clamp(variables.$espacio-lg, 3vw, 2rem);
+    }
+
+    .seccion-catalogo-inicio .titulo-seccion,
+    .seccion-ofertas-seccion-resumen .titulo-seccion {
+      font-size: clamp(1.4rem, 2.5vw, 1.8rem);
+    }
   }
 
   .presentacion-inicio {
@@ -248,7 +267,7 @@
     grid-template-columns: minmax(0, 1fr);
     align-items: center;
     gap: variables.$espacio-md;
-    padding: variables.$espacio-md + variables.$espacio-minimo;
+    padding: clamp(variables.$espacio-lg, 4vw, 2.75rem);
     border-left: .3rem solid var(--color-orange-soft);
     border-radius: variables.$radio-borde;
     background: linear-gradient(135deg, var(--color-page), var(--color-white) 78%);
@@ -263,6 +282,7 @@
     flex-direction: column;
     align-items: flex-start;
     gap: variables.$espacio-intermedio;
+    max-width: 38rem;
 
     > * {
       margin: 0;
@@ -278,7 +298,9 @@
   }
 
   .presentacion-inicio .titulo-seccion {
-    font-size: clamp(1.7rem, 4vw, 2.5rem);
+    max-width: 16ch;
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    line-height: 1.12;
   }
 
   .kicker-inicio {
@@ -300,6 +322,16 @@
     display: flex;
     flex-direction: column;
     gap: variables.$espacio-lg;
+    padding: clamp(variables.$espacio-md, 2.5vw, variables.$espacio-lg);
+    border-left: .3rem solid var(--color-orange-soft);
+    border-radius: variables.$radio-borde;
+    background: linear-gradient(135deg, var(--color-page), var(--color-white) 78%);
+
+    > .titulo-tarjeta {
+      margin: 0;
+      font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+      line-height: 1.3;
+    }
   }
 
 }

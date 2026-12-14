@@ -42,7 +42,7 @@
       flex: 1;
       flex-direction: column;
       width: 100%;
-      padding: 0;
+      padding: variables.$espacio-md;
     }
 
     .card-title {
@@ -71,7 +71,8 @@
       margin: 0 0 variables.$espacio-md;
 
       img {
-        @include mixins.imagen-ajustada(14rem, contain);
+        @include mixins.imagen-ajustada(auto, contain);
+        aspect-ratio: 4 / 3;
         background-color: var(--color-white);
       }
     }

@@ -39,19 +39,23 @@
 }
 
 @mixin bloques-generales {
-  /* ===== Secciones, tarjetas e información adicional ===== */
-  section,
-  aside,
-  article {
+  /* ===== Bloques principales del contenido ===== */
+  .contenido-principal > section,
+  .contenido-principal > aside,
+  .contenido-principal > article,
+  .contenido-principal-layout-inicio > section,
+  .contenido-principal-layout-inicio > aside,
+  .contenido-principal-layout-catalogo > section,
+  .contenido-principal-layout-catalogo > aside {
     background-color: var(--color-block);
     padding: variables.$espacio-lg;
     border: variables.$borde-fino solid var(--color-border);
     border-radius: variables.$radio-borde;
   }
 
-  section,
-  aside {
-    margin-bottom: variables.$espacio-md;
+  .contenido-principal > section + section,
+  .contenido-principal-layout-inicio > section + section {
+    margin-top: variables.$espacio-xs;
   }
 }
 
