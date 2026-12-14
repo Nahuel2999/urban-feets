@@ -20,7 +20,8 @@ El proyecto cuenta con un diseño responsive y una arquitectura de estilos modul
 - **Node.js y npm** para instalar la versión de Sass del proyecto y ejecutar los scripts de compilación.
 - **Git** para el control de versiones y la gestión de ramas.
 - **GitHub** para el almacenamiento y seguimiento del proyecto.
-- **GitHub Pages** para la publicación del sitio web.
+- **Vercel** para desplegar el sitio web desde el repositorio de GitHub.
+- **GitHub Pages** como publicación adicional.
 - **ChatGPT (OpenAI)** como herramienta de apoyo para explorar mejoras, revisar el código y organizar la documentación. Las sugerencias se revisan y adaptan al proyecto antes de incorporarse.
 
 Bootstrap, Google Fonts y Animate.css se cargan desde servicios externos mediante CDN, por lo que requieren conexión a internet.
@@ -46,6 +47,7 @@ urban-feets/
 │   └── contacto.html
 └── scss/
     ├── main.scss
+    ├── _styles.scss
     ├── utilities/
     │   ├── _variables.scss
     │   └── _mixins.scss
@@ -108,9 +110,9 @@ Contiene los estilos de los elementos reutilizables del sitio y la personalizaci
 
 ### Archivo maestro
 
-El archivo `main.scss` constituye el único punto de entrada para la compilación de los estilos.
+El archivo `main.scss` constituye el único punto de entrada para la compilación de los estilos y contiene únicamente `@use "styles"`.
 
-Los `@use` se agrupan al comienzo en el orden `utilities → base → layout → components`. A continuación, los `@include` incorporan los estilos en el orden de la cascada.
+El partial `_styles.scss` reúne los `@use` de `utilities → base → layout → components` y los `@include` que generan los estilos en el orden de la cascada.
 
 El archivo `css/styles.css` es generado automáticamente mediante Sass y no debe editarse de forma manual.
 
@@ -156,7 +158,7 @@ Los precios, talles, beneficios y condiciones se utilizan como contenido de demo
 
 ## SEO on-page y accesibilidad
 
-- Cada página tiene su propio título, descripción y encabezado principal. Los encabezados secundarios organizan el contenido por tema.
+- Cada página tiene su propio título, descripción, palabras clave y encabezado principal. Los encabezados secundarios organizan el contenido por tema.
 - Las imágenes informativas tienen nombres de archivo descriptivos y texto alternativo. Los iconos de beneficios conservan `alt=""` porque el texto contiguo ya comunica la misma información.
 - Los carruseles se controlan manualmente. Los botones, las pestañas y la etiqueta «Unisex» usan naranja claro con texto azul noche. Las ofertas y el subrayado del menú usan un naranja más intenso. En Contacto, el contorno azul noche distingue el foco del formulario y del acordeón.
 
@@ -234,9 +236,13 @@ El historial de commits conserva las distintas etapas de desarrollo y refactoriz
 
 ## Publicación
 
-El sitio está publicado en GitHub Pages desde la rama `main` y la carpeta raíz.
+El sitio está desplegado en Vercel desde el repositorio de GitHub.
 
-[Visitar URBAN FEETS](https://nahuel2999.github.io/urban-feets/)
+[Visitar URBAN FEETS en Vercel](https://urban-feets.vercel.app/)
+
+También está publicado en GitHub Pages desde la rama `main` y la carpeta raíz.
+
+[Visitar URBAN FEETS en GitHub Pages](https://nahuel2999.github.io/urban-feets/)
 
 ## Estado
 
@@ -246,6 +252,6 @@ El sitio está publicado en GitHub Pages desde la rama `main` y la carpeta raíz
 - Arquitectura SCSS modular implementada.
 - Refactorización de estilos completada.
 - Ramas de desarrollo integradas en `main`.
-- Publicado en GitHub Pages.
+- Publicado en Vercel y GitHub Pages.
 
 Proyecto académico desarrollado en el marco del curso de Desarrollo Web de Coderhouse.
