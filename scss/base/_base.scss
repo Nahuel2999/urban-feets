@@ -32,9 +32,14 @@
 
   body {
     font-family: "Poppins", "Roboto", sans-serif;
+    font-size: variables.$texto-base;
     color: var(--color-text);
     background-color: var(--color-page);
-    line-height: 1.6;
+    line-height: 1.65;
+  }
+
+  main p:not(.card-text) {
+    max-width: 68ch;
   }
 }
 

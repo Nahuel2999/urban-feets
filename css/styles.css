@@ -34,9 +34,14 @@ html {
 
 body {
   font-family: "Poppins", "Roboto", sans-serif;
+  font-size: 1rem;
   color: var(--color-text);
   background-color: var(--color-page);
-  line-height: 1.6;
+  line-height: 1.65;
+}
+
+main p:not(.card-text) {
+  max-width: 68ch;
 }
 
 /* ===== Contenedores principales ===== */
@@ -354,7 +359,8 @@ body {
 .tarjeta-producto.card .card-title,
 .tarjeta-oferta.card .card-title {
   min-height: 2.4em;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
+  line-height: 1.3;
 }
 
 .badge-genero {
@@ -373,7 +379,8 @@ body {
 .tarjeta-oferta.card figure {
   display: flex;
   flex-direction: column;
-  margin: 0 0 1rem;
+  gap: 0.35rem;
+  margin: 0 0 0.5rem;
 }
 .tarjeta-producto.card figure img,
 .tarjeta-oferta.card figure img {
@@ -386,10 +393,11 @@ body {
 .tarjeta-producto.card .leyenda-imagen,
 .tarjeta-oferta.card .leyenda-imagen {
   min-height: 2.8em;
+  line-height: 1.35;
 }
 
 .tarjeta-producto.card figure + .card-text {
-  min-height: 4.8rem;
+  min-height: 3.6rem;
 }
 .tarjeta-producto.card figure + .card-text + .card-text {
   min-height: 1.6rem;
@@ -430,13 +438,6 @@ body {
 }
 
 /* ===== Estados interactivos de tarjetas ===== */
-.grilla-productos .tarjeta-producto:hover,
-.grilla-ofertas .tarjeta-oferta:hover,
-.lista-valores .tarjeta-valor:hover {
-  transform: translateY(-0.2rem);
-  border-color: var(--color-orange-soft);
-  box-shadow: 0 0.5rem 1rem rgba(17, 24, 39, 0.15);
-}
 .grilla-productos .tarjeta-producto:focus-within,
 .grilla-ofertas .tarjeta-oferta:focus-within,
 .lista-valores .tarjeta-valor:focus-within {
@@ -449,6 +450,31 @@ body {
   transform: translateY(0);
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .grilla-productos .tarjeta-producto:hover,
+  .grilla-ofertas .tarjeta-oferta:hover,
+  .lista-valores .tarjeta-valor:hover {
+    transform: translateY(-0.2rem);
+    border-color: var(--color-orange-soft);
+    box-shadow: 0 0.5rem 1rem rgba(17, 24, 39, 0.15);
+  }
+}
+@media (hover: none) and (pointer: coarse) {
+  .tarjeta-producto.card .selector-talle .form-select,
+  .tarjeta-producto.card .selector-genero .form-select,
+  .tarjeta-oferta.card .selector-talle .form-select,
+  .tarjeta-oferta.card .selector-genero .form-select {
+    min-height: 2.75rem;
+    padding-block: 0.5rem;
+  }
+  .tarjeta-producto.card .boton-enlace,
+  .tarjeta-oferta.card .boton-enlace {
+    min-height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+}
 .lista-valores {
   list-style: none;
   padding-left: 0;
@@ -530,12 +556,14 @@ body {
 /* ===== Títulos ===== */
 .titulo-seccion {
   color: var(--color-ink);
-  font-size: 1.5rem;
+  font-size: clamp(1.5rem, 2.2vw, 1.9rem);
+  line-height: 1.25;
 }
 
 .titulo-tarjeta {
   color: var(--color-ink);
-  font-size: 1.2rem;
+  font-size: clamp(1.1rem, 1.5vw, 1.2rem);
+  line-height: 1.3;
   text-decoration: underline var(--color-orange-soft);
   text-underline-offset: 0.2em;
 }
@@ -551,6 +579,7 @@ img {
 .leyenda-imagen {
   color: var(--color-muted);
   font-size: 0.875rem;
+  line-height: 1.4;
 }
 
 /* ===== Carousel Bootstrap personalizado ===== */
@@ -794,12 +823,47 @@ textarea {
 }
 
 .descripcion-producto {
-  min-height: 3.2em;
+  min-height: 2.8em;
+  line-height: 1.45;
+}
+
+.precio-producto {
+  padding-top: 0.35rem;
+  border-top: 0.0625rem solid var(--color-border);
+  font-weight: 700;
 }
 
 .selector-talle,
 .selector-genero {
   margin-top: 0;
+  margin-bottom: 0.5rem !important;
+}
+
+.tarjeta-producto.card .selector-talle label,
+.tarjeta-producto.card .selector-genero label,
+.tarjeta-oferta.card .selector-talle label,
+.tarjeta-oferta.card .selector-genero label {
+  margin-top: 0;
+  margin-bottom: 0.35rem;
+  font-size: 0.875rem;
+}
+.tarjeta-producto.card .selector-talle .form-select,
+.tarjeta-producto.card .selector-genero .form-select,
+.tarjeta-oferta.card .selector-talle .form-select,
+.tarjeta-oferta.card .selector-genero .form-select {
+  line-height: 1.4;
+}
+.tarjeta-producto.card .lista-precios,
+.tarjeta-oferta.card .lista-precios {
+  margin-bottom: 0.5rem;
+  padding-top: 0.35rem;
+  border-top: 0.0625rem solid var(--color-border);
+  line-height: 1.45;
+}
+.tarjeta-producto.card .lista-precios li:last-child,
+.tarjeta-oferta.card .lista-precios li:last-child {
+  font-size: 1.05em;
+  font-weight: 700;
 }
 
 /* ===== Controles compactos de catálogo ===== */

@@ -47,7 +47,8 @@
 
     .card-title {
       min-height: 2.4em;
-      margin-bottom: variables.$espacio-md;
+      margin-bottom: variables.$espacio-sm;
+      line-height: 1.3;
     }
   }
 
@@ -68,7 +69,8 @@
     figure {
       display: flex;
       flex-direction: column;
-      margin: 0 0 variables.$espacio-md;
+      gap: variables.$espacio-xs;
+      margin: 0 0 variables.$espacio-sm;
 
       img {
         @include mixins.imagen-ajustada(auto, contain);
@@ -79,13 +81,14 @@
 
     .leyenda-imagen {
       min-height: 2.8em;
+      line-height: 1.35;
     }
   }
 
   .tarjeta-producto.card {
     figure {
       + .card-text {
-        min-height: 4.8rem;
+        min-height: 3.6rem;
       }
 
       + .card-text + .card-text {
@@ -149,18 +152,42 @@
   .grilla-productos .tarjeta-producto,
   .grilla-ofertas .tarjeta-oferta,
   .lista-valores .tarjeta-valor {
-    &:hover {
-      transform: translateY(-.2rem);
-      border-color: var(--color-orange-soft);
-      box-shadow: 0 variables.$espacio-sm variables.$espacio-md variables.$sombra-tarjeta;
-    }
-
     &:focus-within {
       @include mixins.foco-visible;
     }
 
     &:active {
       transform: translateY(0);
+    }
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .grilla-productos .tarjeta-producto,
+    .grilla-ofertas .tarjeta-oferta,
+    .lista-valores .tarjeta-valor {
+      &:hover {
+        transform: translateY(-.2rem);
+        border-color: var(--color-orange-soft);
+        box-shadow: 0 variables.$espacio-sm variables.$espacio-md variables.$sombra-tarjeta;
+      }
+    }
+  }
+
+  @media (hover: none) and (pointer: coarse) {
+    .tarjeta-producto.card,
+    .tarjeta-oferta.card {
+      .selector-talle .form-select,
+      .selector-genero .form-select {
+        min-height: 2.75rem;
+        padding-block: variables.$espacio-sm;
+      }
+
+      .boton-enlace {
+        min-height: 2.75rem;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
     }
   }
 
@@ -184,12 +211,48 @@
 
 @mixin descripcion-selectores {
   .descripcion-producto {
-    min-height: 3.2em;
+    min-height: 2.8em;
+    line-height: 1.45;
+  }
+
+  .precio-producto {
+    padding-top: variables.$espacio-xs;
+    border-top: variables.$borde-fino solid var(--color-border);
+    font-weight: 700;
   }
 
   .selector-talle,
   .selector-genero {
     margin-top: 0;
+    margin-bottom: variables.$espacio-sm !important;
+  }
+
+  .tarjeta-producto.card,
+  .tarjeta-oferta.card {
+    .selector-talle,
+    .selector-genero {
+      label {
+        margin-top: 0;
+        margin-bottom: variables.$espacio-xs;
+        font-size: variables.$texto-secundario;
+      }
+
+      .form-select {
+        line-height: 1.4;
+      }
+    }
+
+    .lista-precios {
+      margin-bottom: variables.$espacio-sm;
+      padding-top: variables.$espacio-xs;
+      border-top: variables.$borde-fino solid var(--color-border);
+      line-height: 1.45;
+
+      li:last-child {
+        font-size: 1.05em;
+        font-weight: 700;
+      }
+    }
   }
 }
 
