@@ -494,6 +494,45 @@ main p:not(.card-text) {
   gap: 1rem;
 }
 
+.pagina-catalogo .imagen-carrusel {
+  height: clamp(11rem, 22vw, 17rem);
+}
+
+.pagina-catalogo .carrusel-sitio .carousel-caption {
+  bottom: 1.5rem;
+  padding-block: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.pagina-catalogo .seccion-ofertas-catalogo {
+  padding: 0.5rem 1rem;
+  gap: 0.5rem;
+}
+.pagina-catalogo .seccion-ofertas-catalogo .titulo-seccion {
+  font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+  line-height: 1.25;
+}
+.pagina-catalogo .seccion-ofertas-catalogo p {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+.pagina-catalogo .seccion-ofertas-catalogo .boton-enlace {
+  padding-block: 0.4em;
+}
+
+.contenido-contacto .seccion-contacto figure {
+  margin-bottom: 0.5rem;
+}
+.contenido-contacto .seccion-contacto figure img {
+  width: 100%;
+  height: clamp(12rem, 25vw, 18rem);
+  object-fit: cover;
+}
+
+.contenido-sobre-nosotros .seccion-sobre-nosotros .leyenda-imagen {
+  margin-top: 0.5rem;
+}
+
 .formulario-contacto {
   display: flex;
   flex-direction: column;
@@ -1053,9 +1092,9 @@ textarea {
 }
 
 .presentacion-inicio .titulo-seccion {
-  max-width: 16ch;
-  font-size: clamp(2rem, 5vw, 3.25rem);
-  line-height: 1.12;
+  max-width: 20ch;
+  font-size: clamp(2rem, 4.4vw, 3rem);
+  line-height: 1.1;
 }
 
 .kicker-inicio {
